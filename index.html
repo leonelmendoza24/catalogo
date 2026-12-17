@@ -73,15 +73,6 @@ nav.scrolled{background:#0B0C0FF2;backdrop-filter:blur(14px);border-bottom:1px s
 .bg{background:#000;align-self:start;margin-top:64px}
 .bg video{display:block;width:100%;height:auto;background:#000;pointer-events:none}
 @media(max-width:860px){.wg,.pl{grid-template-columns:1fr}.bg{margin-top:24px}}
-/* destacados */
-.ft{position:relative;min-height:92vh;display:flex;align-items:flex-end;padding:0}
-.ft .im{position:absolute;inset:0}.ft .im::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(#0008,transparent 40%,#000e)}
-.ft .tx{position:relative;z-index:2;padding:0 clamp(20px,5vw,72px) 70px;max-width:760px}
-.ft h3{font-size:clamp(2.4rem,5vw,4.4rem);margin:14px 0}
-.ft p{color:var(--are);max-width:460px;margin-bottom:24px}
-.sp{display:grid;grid-template-columns:5fr 6fr;gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(80px,10vw,140px) 0}
-.sp .im{aspect-ratio:4/5}.sp h3{font-size:clamp(2.2rem,4.4vw,3.8rem);margin:14px 0 20px}.sp p{color:var(--are);max-width:420px;margin-bottom:26px}
-@media(max-width:820px){.sp{grid-template-columns:1fr}}
 @media(max-width:700px){
  #hero h1{font-size:clamp(3rem,16vw,5.2rem)}
  #hero p{font-size:.92rem;line-height:1.65}
@@ -91,9 +82,6 @@ nav.scrolled{background:#0B0C0FF2;backdrop-filter:blur(14px);border-bottom:1px s
  .fl{gap:6px 18px;margin:34px 0 38px}
  .fl button{font-size:.66rem}
  .bg{margin-top:20px}
- .row{grid-template-columns:38px 1fr}
- .row a{grid-column:2}
- .row p{grid-column:2/3}
  .ma h3{font-size:2.1rem}
  #contacto{align-items:flex-start;padding-top:110px}
  #contacto h2{font-size:clamp(2.7rem,14vw,4.6rem)}
@@ -101,19 +89,6 @@ nav.scrolled{background:#0B0C0FF2;backdrop-filter:blur(14px);border-bottom:1px s
  footer{padding:56px 0 34px}
  .wa{width:54px;height:54px}
 }
-.lk{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--amb);cursor:pointer;background:none;border:0;border-bottom:1px solid var(--amb);padding:0 0 4px;font-family:var(--sans)}
-/* servicios */
-#svc{background:var(--ch)}
-.sg{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(30px,6vw,90px);margin-top:70px}
-.row{display:grid;grid-template-columns:50px 1fr auto;gap:12px;align-items:baseline;padding:22px 0;border-bottom:1px solid #777A8033;cursor:pointer;transition:.5s}
-.row span{font-size:.7rem;letter-spacing:.2em;color:var(--amb)}
-.row h3{font-size:clamp(1.5rem,2.6vw,2.3rem);transition:.5s}
-.row a{font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--amb);opacity:.7}
-.row p{grid-column:2/4;font-size:.86rem;color:var(--are);max-height:0;opacity:0;overflow:hidden;transition:.7s}
-.row.on h3{padding-left:14px;color:#fff}.row.on p{max-height:70px;opacity:1;margin-top:6px}.row.on a{opacity:1}
-.pv{position:sticky;top:90px;aspect-ratio:4/5;align-self:start}
-.pv .im{position:absolute;inset:0;opacity:0;transition:opacity 1s}.pv .im.on{opacity:1}
-@media(max-width:860px){.sg{grid-template-columns:1fr}.pv{display:none}.row p{max-height:70px;opacity:1}}
 /* portafolio */
 .fl{display:flex;gap:8px 30px;flex-wrap:wrap;margin:44px 0 56px}
 .fl button{background:none;border:0;border-bottom:1px solid transparent;color:var(--are);font:400 .72rem var(--sans);letter-spacing:.22em;text-transform:uppercase;padding:6px 0;cursor:pointer;transition:.4s}
@@ -125,13 +100,6 @@ nav.scrolled{background:#0B0C0FF2;backdrop-filter:blur(14px);border-bottom:1px s
 .gi figcaption b{font:300 1.3rem var(--serif);letter-spacing:0;text-transform:none;color:var(--mar)}
 @media(max-width:860px){.gr{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.gr{grid-template-columns:1fr}}
-/* detalle */
-#det{background:var(--k2)}
-.dg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,28px);margin-top:70px;align-items:start}
-.dg .im{aspect-ratio:4/3}
-.dg figcaption{margin-top:12px;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--are)}
-@media(max-width:860px){.dg{grid-template-columns:repeat(2,minmax(0,1fr))}.dg figure:last-child:nth-child(odd){grid-column:2}}
-@media(max-width:520px){.dg{grid-template-columns:1fr}.dg figure:last-child:nth-child(odd){grid-column:auto}}
 /* materiales */
 #materiales{background:#000}
 .matg{display:grid;grid-template-columns:1fr .8fr;gap:clamp(32px,7vw,100px);align-items:center}
@@ -196,8 +164,8 @@ footer a,footer p{display:block;color:var(--are);font-size:.9rem}footer a:hover{
 </head>
 <body>
 <a class="skip-link" href="#main">Saltar al contenido</a>
-<nav><b>CARPINTERÍA</b><div class="nl"><a href="#why">Firma</a><a href="#svc">Servicios</a><a href="#portafolio">Portafolio</a><a href="#materiales">Materiales</a><a href="#proceso">Proceso</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a></div><button id="bg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mm"><i></i><i></i></button></nav>
-<div id="mm" aria-hidden="true"><a href="#why">Firma</a><a href="#svc">Servicios</a><a href="#portafolio">Portafolio</a><a href="#materiales">Materiales</a><a href="#proceso">Proceso</a><a href="#faq">Preguntas</a><a href="#contacto" data-wa>Cotizar por WhatsApp</a></div>
+<nav><b>CARPINTERÍA</b><div class="nl"><a href="#why">Firma</a><a href="#portafolio">Portafolio</a><a href="#materiales">Materiales</a><a href="#proceso">Proceso</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a></div><button id="bg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mm"><i></i><i></i></button></nav>
+<div id="mm" aria-hidden="true"><a href="#why">Firma</a><a href="#portafolio">Portafolio</a><a href="#materiales">Materiales</a><a href="#proceso">Proceso</a><a href="#faq">Preguntas</a><a href="#contacto" data-wa>Cotizar por WhatsApp</a></div>
 <main id="main">
 
 <header id="hero"><div class="im" id="hi"></div><div class="side">Santa Marta · Colombia · N.º 01</div>
@@ -206,13 +174,7 @@ footer a,footer p{display:block;color:var(--are);font-size:.9rem}footer a:hover{
 <section id="why"><div class="w"><div class="wg"><div class="rv"><div class="tag">La firma</div><h2>Cada espacio merece algo <em>extraordinario.</em></h2><p class="lead">En CARPINTERÍA entendemos que cada espacio tiene su propia personalidad. Por eso, desarrollamos soluciones de carpintería a medida que combinan diseño, funcionalidad y acabados de alta calidad. Cuidamos cada detalle para entregar proyectos que transformen los espacios y superen las expectativas.</p></div><div class="bg rv"><video src="conversor.mp4" autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback tabindex="-1" aria-hidden="true"></video></div></div>
 <div class="pl rv"><div><b>I</b><h3>Acabados de lujo</h3><p>Maderas, herrajes y superficies elegidos y rematados con atención al detalle.</p></div><div><b>II</b><h3>Cumplimiento y compromiso</h3><p>Planificamos cada etapa para entregar lo acordado, en el tiempo acordado.</p></div><div><b>III</b><h3>Instalación profesional</h3><p>Cada pieza se instala con precisión para que el resultado sea impecable.</p></div></div></div></section>
 
-<section id="feat" style="padding:0"><div id="f1"></div><div class="w"><div id="f2"></div></div></section>
-
-<section id="svc"><div class="w"><div class="tag rv">Servicios</div><h2 class="rv">Siete maneras de <em>transformar</em> un espacio.</h2><div class="sg"><div id="rows"></div><div class="pv" id="pv"></div></div></div></section>
-
 <section id="portafolio"><div class="w"><div class="tag rv">Portafolio</div><h2 class="rv">Proyectos que <em>hablan</em> por sí solos.</h2><div class="fl" id="fl"></div><div class="gr" id="gr"></div></div></section>
-
-<section id="det"><div class="w"><div class="tag rv">Nuestro trabajo en detalle</div><h2 class="rv">La diferencia está en los <em>detalles.</em></h2><div class="dg rv" id="dg"></div></div></section>
 
 <section id="materiales"><div class="w matg"><div class="rv"><div class="tag">Materiales y acabados</div><h2>La textura perfecta para cada <em>espacio.</em></h2><p>Explora distintas opciones de materiales, vetas y relieves para encontrar el acabado que mejor acompaña tu proyecto. Te asesoramos para elegir una solución que combine diseño, funcionalidad y durabilidad.</p><a class="btn f" data-wa="Hola, quisiera conocer las opciones de materiales y acabados para mi proyecto." href="#contacto">Consultar materiales</a></div><div class="matimg rv"><video src="materialesvideo2.mp4" poster="material.jpeg" autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback tabindex="-1" aria-hidden="true"></video></div></div></section>
 
@@ -232,7 +194,7 @@ footer a,footer p{display:block;color:var(--are);font-size:.9rem}footer a:hover{
 <form class="rv" id="fm" novalidate><label>Nombre<input id="fn" name="name" autocomplete="name" required aria-describedby="fs"></label><label>Tipo de espacio<select id="fq" name="space"><option>Cocina</option><option>Closet o vestidor</option><option>Habitación o mobiliario</option><option>Baño</option><option>Centro de entretenimiento o paneles</option><option>Puertas o muebles personalizados</option><option>Remodelación</option></select></label><label>Cuéntanos tu idea<textarea id="fx" name="message" required aria-describedby="fs"></textarea></label><button class="btn f" type="submit">Enviar por WhatsApp</button><div id="fs" role="status" aria-live="polite"></div></form></div></section>
 
 </main>
-<footer><div class="w"><div class="fo"><div><b>CARPINTERÍA</b><p style="margin-top:14px">Carpintería a medida.<br>Santa Marta, Magdalena, Colombia.</p><a data-wa href="#contacto" style="color:var(--amb);margin-top:12px">WhatsApp</a></div><div><h4>Navegación</h4><a href="#why">Firma</a><a href="#svc">Servicios</a><a href="#portafolio">Portafolio</a><a href="#materiales">Materiales</a><a href="#faq">Preguntas</a></div></div><p class="cp">© 2026 CARPINTERÍA. Todos los derechos reservados.</p></div></footer>
+<footer><div class="w"><div class="fo"><div><b>CARPINTERÍA</b><p style="margin-top:14px">Carpintería a medida.<br>Santa Marta, Magdalena, Colombia.</p><a data-wa href="#contacto" style="color:var(--amb);margin-top:12px">WhatsApp</a></div><div><h4>Navegación</h4><a href="#why">Firma</a><a href="#portafolio">Portafolio</a><a href="#materiales">Materiales</a><a href="#faq">Preguntas</a></div></div><p class="cp">© 2026 CARPINTERÍA. Todos los derechos reservados.</p></div></footer>
 
 <a class="wa" data-wa href="#contacto" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.3-.5.1-1.1.1-3.6-.9-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.100 1-2.400c.2-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5l1 2.200c.1.2.1.4 0 .6l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.500.3.1.5.1.7-.1l1-1.200c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.6.4.1.1.1.8-.2 1.500z"/></svg></a>
 
@@ -257,10 +219,13 @@ var PROYECTOS=[
  {c:"Habitaciones",t:"Centro de entretenimiento moderno",d:"Panel y mueble para televisión con líneas limpias, almacenamiento integrado y iluminación ambiental.",im:[{k:"panel",s:1,src:"centro de entretenimiento.jpeg"},{k:"panel",s:2,src:"centro de entretenimiento 2.jpeg"}]},
  {c:"Mobiliario",t:"Centro de entretenimiento en madera",d:"Mueble personalizado con combinación de madera natural, superficies claras y distribución funcional.",im:[{k:"detail",s:1,src:"centro de entretenimiento 3.jpeg"}]},
  {c:"Otros proyectos",t:"Puertas y carpintería interior",d:"Piezas fabricadas a medida para proyectos de remodelación y adaptación de interiores.",im:[{k:"panel",s:2,src:"puerta.jpeg"}]},
- {c:"Cocinas",t:"Cocina con isla y marcos oscuros",d:"Cocina con distribución amplia, superficies claras y contrastes modernos en madera oscura.",im:[{k:"kitchen",s:2,src:"cocina 5.jpeg"}]}
+ {c:"Cocinas",t:"Cocina con isla y marcos oscuros",d:"Cocina con distribución amplia, superficies claras y contrastes modernos en madera oscura.",im:[{k:"kitchen",s:2,src:"cocina 5.jpeg"}]},
+ {c:"Cocinas",t:"Cocina integral en madera clara",d:"Cocina a medida con almacenamiento superior e inferior, acabado en madera clara y detalles decorativos.",im:[{k:"kitchen",s:0,src:"Gemini_Generated_Image_ed4046cb68b21eb9.jpeg"}]},
+ {c:"Closets",t:"Vestidor modular con almacenamiento abierto",d:"Closet de pared a pared con puertas corredizas, cajones y espacios abiertos para organizar cada prenda.",im:[{k:"closet",s:0,src:"nhgjhg.jpeg"},{k:"closet",s:1,src:"jhgjgj.jpeg"},{k:"closet",s:2,src:"nfghgfyfy.jpeg"},{k:"closet",s:3,src:"ngfghfhgfh.jpeg"}]},
+ {c:"Habitaciones",t:"Centro de entretenimiento con iluminación",d:"Panel para televisión con mueble flotante, repisas decorativas e iluminación cálida integrada.",im:[{k:"panel",s:1,src:"gjhghj.jpeg"}]},
+ {c:"Otros proyectos",t:"Puertas interiores a medida",d:"Puertas corredizas y abatibles en madera, diseñadas para integrarse con los acabados de cada espacio.",im:[{k:"panel",s:2,src:"gfhgf.jpeg"},{k:"panel",s:3,src:"gfhhg.jpeg"},{k:"panel",s:0,src:"njhjgjh.jpeg"}]},
+ {c:"Mobiliario",t:"Mueble de baño con doble lavamanos",d:"Mueble de baño suspendido en madera con dos lavamanos, cubierta clara y espejo amplio.",im:[{k:"bath",s:0,src:"nvjh.jpeg"}]}
 ];
-var DETALLES=[{k:"detail",s:0,src:"cocina4.jpeg",t:"Acabados y superficies"},{k:"detail",s:1,src:"closet1.jpeg",t:"Organización interior"},{k:"detail",s:3,src:"closet2.jpeg",t:"Iluminación integrada"}];
-var SERVICIOS=[["Cocinas integrales","Cocinas a medida con acabados de lujo e iluminación integrada.",{k:"kitchen",s:0,src:"cocina1.jpeg"}],["Closets y vestidores","Orden y elegancia con luz interior y herrajes de precisión.",{k:"closet",s:0,src:"closet1.jpeg"}],["Habitaciones y mobiliario","Piezas que dan carácter a cada habitación.",{k:"panel",s:1,src:"centro de entretenimiento.jpeg"}],["Muebles para baños","Muebles y superficies con acabados funcionales y duraderos.",{k:"bath",s:0,src:"cocina 5.jpeg"}],["Centros de entretenimiento y paneles decorativos","Paneles de madera que convierten una pared en protagonista.",{k:"panel",s:0,src:"centro de entretenimiento 2.jpeg"}],["Puertas y muebles personalizados","Piezas únicas fabricadas según tu espacio y tu estilo.",{k:"detail",s:1,src:"puerta.jpeg"}],["Remodelaciones y proyectos de interiores","Transformamos espacios completos, del concepto a la entrega.",{k:"kitchen",s:2,src:"sala.jpeg"}]];
 var TESTIMONIOS=[]; /* ej.: [{q:"Texto real del cliente",n:"Nombre, proyecto"}] — solo opiniones reales */
 /* ======================================= */
 var $=function(s){return document.querySelector(s)},U=0;
@@ -303,23 +268,11 @@ function pic(o,alt,cls,priority){var loading=priority?'eager':'lazy';return '<di
 /* hero y contacto */
 $("#hi").outerHTML=pic(HERO,"Cocina de lujo con iluminación cálida","",true).replace('class="im "','class="im" id="hi"');
 $("#ci").outerHTML=pic(CONTACTO,"Cocina de lujo al atardecer").replace('class="im "','class="im" id="ci"');
-/* destacados */
 var P=PROYECTOS;
-$("#f1").innerHTML='<div class="ft">'+pic(P[0].im[0],P[0].t,"")+'<div class="tx rv"><div class="tag">Proyecto destacado · '+P[0].c+'</div><h3>'+P[0].t+'</h3><p>'+P[0].d+'</p><button class="lk" data-p="0">Ver proyecto</button></div></div>';
-$("#f2").innerHTML='<div class="sp"><div class="rv">'+pic(P[2].im[0],P[2].t)+'</div><div class="rv"><div class="tag">Proyecto destacado · '+P[2].c+'</div><h3>'+P[2].t+'</h3><p>'+P[2].d+'</p><button class="lk" data-p="2">Ver proyecto</button></div></div>';
-/* servicios */
-var rows="",pv="";
-SERVICIOS.forEach(function(s,i){rows+='<div class="row rv'+(i?"":" on")+'" data-i="'+i+'" tabindex="0" role="button" aria-label="Mostrar '+s[0]+'"><span>0'+(i+1)+'</span><h3>'+s[0]+'</h3><a data-wa="Hola, me interesa el servicio de '+s[0].toLowerCase()+' de CARPINTERÍA y quisiera solicitar información." href="#contacto">Consultar →</a><p>'+s[1]+'</p></div>';pv+=pic(s[2],s[0]).replace('class="im "','class="im'+(i?"":" on")+'"')});
-$("#rows").innerHTML=rows;$("#pv").innerHTML=pv;
-document.querySelectorAll(".row").forEach(function(r){r.addEventListener("mouseenter",act);r.addEventListener("click",act)});
-document.querySelectorAll(".row").forEach(function(r){r.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();act.call(r)}})});
-function act(){var i=+this.dataset.i;document.querySelectorAll(".row").forEach(function(x,j){x.classList.toggle("on",j==i)});document.querySelectorAll("#pv .im").forEach(function(x,j){x.classList.toggle("on",j==i)})}
 /* portafolio */
 var cats=["Todos","Cocinas","Closets","Habitaciones","Mobiliario","Otros proyectos"],fl=$("#fl"),gr=$("#gr");
 cats.forEach(function(c,i){var b=document.createElement("button");b.textContent=c;b.setAttribute("aria-pressed",i?"false":"true");if(!i)b.className="on";b.onclick=function(){fl.querySelectorAll("button").forEach(function(x){x.className="";x.setAttribute("aria-pressed","false")});b.className="on";b.setAttribute("aria-pressed","true");gr.querySelectorAll(".gi").forEach(function(g){g.classList.toggle("off",c!="Todos"&&g.dataset.c!=c)})};fl.appendChild(b)});
 P.forEach(function(p,i){var f=document.createElement("figure");f.className="gi rv";f.dataset.c=p.c;f.dataset.p=i;f.tabIndex=0;f.setAttribute("role","button");f.setAttribute("aria-label","Ver proyecto: "+p.t);f.innerHTML=pic(p.im[0],p.t)+'<figcaption><b>'+p.t+'</b><span>'+p.c+'</span></figcaption>';gr.appendChild(f)});
-/* detalles */
-$("#dg").innerHTML=DETALLES.map(function(o){return '<figure>'+pic(o,o.t)+'<figcaption>'+o.t+'</figcaption></figure>'}).join("");
 /* testimonios */
 $("#tq").innerHTML=TESTIMONIOS.length?TESTIMONIOS.map(function(t){return '<div class="tq rv"><q>“'+t.q+'”</q><small>'+t.n+'</small></div>'}).join(""):'';
 if(!TESTIMONIOS.length)$("#tes").style.display="none";
@@ -357,7 +310,7 @@ wire();
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1});
 document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
 if(!matchMedia("(prefers-reduced-motion:reduce)").matches){var h=$("#hi");addEventListener("scroll",function(){if(scrollY<1200)h.style.translate="0 "+scrollY*.12+"px"},{passive:true})}
-var navEl=document.querySelector("nav"),navLinks=document.querySelectorAll(".nl a"),navSections=["why","svc","portafolio","materiales","proceso","faq","contacto"].map(function(id){return document.getElementById(id)}).filter(Boolean);
+var navEl=document.querySelector("nav"),navLinks=document.querySelectorAll(".nl a"),navSections=["why","portafolio","materiales","proceso","faq","contacto"].map(function(id){return document.getElementById(id)}).filter(Boolean);
 function updateNav(){navEl.classList.toggle("scrolled",scrollY>30);var active="";navSections.forEach(function(section){if(section.getBoundingClientRect().top<=180)active=section.id});navLinks.forEach(function(link){var id=link.getAttribute("href").slice(1);link.classList.toggle("on",id===active)})}
 addEventListener("scroll",updateNav,{passive:true});updateNav();
 addEventListener("resize",function(){if(innerWidth>820&&mm.classList.contains("on"))menu(false)},{passive:true});
